@@ -1,0 +1,10 @@
+{
+  "name": "Argentina Rewards",
+  "short_name": "AR Rewards",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f4",
+  "theme_color": "#075b45",
+  "description": "Prototipo educativo de encuestas y puntos virtuales.",
+  "icons": []
+}
