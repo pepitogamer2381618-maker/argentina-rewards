@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#075b45">
+  <meta name="description" content="Argentina Rewards: demo de encuestas y puntos virtuales.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>Argentina Rewards 🇦🇷</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Argentina Rewards inicio">🇦🇷 Argentina <b>Rewards</b></a>
+    <button id="menuButton" class="menu-button" aria-label="Abrir menú" aria-expanded="false">⋮</button>
+    <nav id="menu" class="menu hidden">
+      <button data-view="home">Inicio</button>
+      <button data-view="history">Historial</button>
+      <button data-view="withdraw">Canje (demo)</button>
+      <button data-view="about">Acerca de</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">TU ESPACIO DE ENCUESTAS</p>
+      <h1>Sumá puntos<br>con tu opinión.</h1>
+      <p>Respondé encuestas de prueba y explorá cómo funciona el sistema.</p>
+      <div class="balance-card">
+        <span>Tu saldo virtual</span>
+        <strong id="balance">0 ARP</strong>
+        <small>ARP son puntos ficticios de esta demostración.</small>
+      </div>
+    </section>
+
+    <section id="homeView" class="view">
+      <div class="section-heading"><div><p class="eyebrow">DISPONIBLES</p><h2>Encuestas</h2></div><span class="pill">Modo demo</span></div>
+      <div id="surveyList" class="survey-list"></div>
+    </section>
+
+    <section id="historyView" class="view hidden">
+      <p class="eyebrow">TU ACTIVIDAD</p><h2>Historial</h2>
+      <div id="historyList" class="panel">Todavía no completaste encuestas.</div>
+    </section>
+
+    <section id="withdrawView" class="view hidden">
+      <p class="eyebrow">CANJES</p><h2>Probá el menú de canje</h2>
+      <div class="panel">
+        <p>Esta versión es una simulación. No envía dinero ni realiza transferencias.</p>
+        <label for="method">Método de ejemplo</label>
+        <select id="method"><option>Google Wallet (simulación)</option><option>Personal Pay (simulación)</option></select>
+        <button id="redeemButton" class="primary">Simular solicitud</button>
+        <p id="redeemMessage" class="notice" role="status">No ingreses correos, claves ni datos bancarios. No se necesitan para esta demo.</p>
+      </div>
+    </section>
+
+    <section id="aboutView" class="view hidden">
+      <p class="eyebrow">INFORMACIÓN</p><h2>Sobre el proyecto</h2>
+      <div class="panel">
+        <p><b>Argentina Rewards</b> es un prototipo educativo. Las encuestas, los puntos y los canjes son ficticios.</p>
+        <p>No hay pagos reales, premios garantizados ni conexión con Google Wallet o Personal Pay. No ingreses información personal o financiera.</p>
+        <p>Los datos de progreso se guardan solamente en este navegador mediante almacenamiento local.</p>
+      </div>
+    </section>
+  </main>
+  <footer>Hecho como prototipo independiente 🇦🇷 · Sin pagos reales</footer>
+  <script src="app.js"></script>
+</body>
+</html>
