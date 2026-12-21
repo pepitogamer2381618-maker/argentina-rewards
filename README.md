@@ -19,3 +19,6 @@ Prototipo web educativo de encuestas y puntos virtuales.
 4. Guardá y esperá a que GitHub Pages publique el sitio.
 
 Los datos de la demo se guardan en el almacenamiento local del navegador y no se sincronizan entre dispositivos.
+
+## Preparación del backend Firebase
+Se añadieron `firebase-config.example.js`, `firestore.rules` y `BACKEND_SETUP.md` como base de integración. El backend aún no está activado: hacen falta un proyecto Firebase, configuración y funciones de servidor. Las reglas bloquean escrituras desde el cliente para proteger los saldos.
