@@ -1,24 +1,28 @@
 # 🇦🇷 Argentina Rewards
 
-Prototipo web educativo de encuestas y puntos virtuales.
+Interfaz web de Argentina Rewards. El servicio todavía no está operativo.
 
-## Qué incluye
-- Diseño adaptable a celulares.
-- Tres encuestas ficticias.
-- Saldo e historial guardados localmente en el navegador.
-- Menú ⋮ con Inicio, Historial, Canje de demostración y Acerca de.
-- Simulación de solicitud de canje sin transferencias.
+## Estado real
+- No hay encuestas remuneradas conectadas.
+- No se generan puntos ni saldos ficticios.
+- No se aceptan solicitudes de retiro.
+- No se realizan transferencias ni pagos.
+- No se almacenan datos financieros en el navegador.
 
-## Importante
-**Esta versión no paga dinero ni entrega premios reales.** ARP son puntos ficticios sin valor monetario. Google Wallet y Personal Pay aparecen únicamente como ejemplos visuales; no existe integración con esos servicios. No se solicitan ni almacenan correos, contraseñas o datos bancarios.
+## Importante: GitHub no procesa pagos
+GitHub puede guardar el código y publicar la interfaz con GitHub Pages, pero GitHub Pages es hosting estático: no ejecuta una API privada ni procesa pagos. GitHub Actions sirve para automatizar tareas de compilación y despliegue; no reemplaza un backend permanente para validar encuestas, usuarios y saldos.
 
-## Publicar con GitHub Pages
+Para lanzar el servicio real hacen falta:
+1. Un backend seguro con autenticación y base de datos.
+2. Un proveedor legítimo de encuestas que permita recompensas en Argentina.
+3. Validación del proveedor antes de acreditar cada recompensa.
+4. Un procesador de pagos autorizado y fondos disponibles.
+5. Revisión de requisitos legales, privacidad y edad aplicables, con supervisión adulta responsable.
+
+## Publicar la interfaz
 1. Abrí Settings → Pages en el repositorio.
 2. En Build and deployment, elegí Deploy from a branch.
 3. Elegí la rama `main` y la carpeta `/ (root)`.
 4. Guardá y esperá a que GitHub Pages publique el sitio.
 
-Los datos de la demo se guardan en el almacenamiento local del navegador y no se sincronizan entre dispositivos.
-
-## Preparación del backend Firebase
-Se añadieron `firebase-config.example.js`, `firestore.rules` y `BACKEND_SETUP.md` como base de integración. El backend aún no está activado: hacen falta un proyecto Firebase, configuración y funciones de servidor. Las reglas bloquean escrituras desde el cliente para proteger los saldos.
+No subas contraseñas, claves privadas, códigos 2SV ni credenciales bancarias a GitHub.
