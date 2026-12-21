@@ -1,0 +1,33 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Perfiles: cada usuario autenticado solo puede leer su propio perfil.
+    // El cliente no puede crear ni modificar saldos.
+    match /users/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow create, update, delete: if false;
+    }
+
+    // Encuestas publicadas: lectura solamente.
+    match /surveys/{surveyId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Respuestas, puntos y retiros deben procesarse desde un backend confiable
+    // con validación y controles antifraude. Hasta que exista ese backend,
+    // se bloquean todas las operaciones desde el cliente.
+    match /surveyResponses/{responseId} {
+      allow read, write: if false;
+    }
+
+    match /withdrawalRequests/{requestId} {
+      allow read, write: if false;
+    }
+
+    // Denegar cualquier ruta no declarada.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
