@@ -1,0 +1,6 @@
+{
+  "appId": "com.argentinarewards.app",
+  "appName": "Argentina Rewards",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
