@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#075b45">
-  <meta name="description" content="Argentina Rewards: demo de encuestas y puntos virtuales.">
+  <meta name="description" content="Argentina Rewards: plataforma de encuestas y recompensas.">
   <link rel="manifest" href="manifest.json">
   <link rel="stylesheet" href="style.css">
   <title>Argentina Rewards 🇦🇷</title>
@@ -16,54 +16,55 @@
     <nav id="menu" class="menu hidden">
       <button data-view="home">Inicio</button>
       <button data-view="history">Historial</button>
-      <button data-view="withdraw">Canje (demo)</button>
+      <button data-view="withdraw">Retiros</button>
       <button data-view="about">Acerca de</button>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <p class="eyebrow">TU ESPACIO DE ENCUESTAS</p>
-      <h1>Sumá puntos<br>con tu opinión.</h1>
-      <p>Respondé encuestas de prueba y explorá cómo funciona el sistema.</p>
+      <p class="eyebrow">ARGENTINA REWARDS</p>
+      <h1>Tu opinión<br>puede contar.</h1>
+      <p>Estamos preparando la conexión con proveedores verificados de encuestas y recompensas.</p>
       <div class="balance-card">
-        <span>Tu saldo virtual</span>
-        <strong id="balance">0 ARP</strong>
-        <small>ARP son puntos ficticios de esta demostración.</small>
+        <span>Saldo disponible</span>
+        <strong id="balance">No disponible</strong>
+        <small>No se acredita dinero ni puntos hasta conectar y verificar un proveedor real.</small>
       </div>
     </section>
 
     <section id="homeView" class="view">
-      <div class="section-heading"><div><p class="eyebrow">DISPONIBLES</p><h2>Encuestas</h2></div><span class="pill">Modo demo</span></div>
-      <div id="surveyList" class="survey-list"></div>
+      <div class="section-heading"><div><p class="eyebrow">OPORTUNIDADES</p><h2>Encuestas</h2></div></div>
+      <div class="panel">
+        <h3>Encuestas todavía no disponibles</h3>
+        <p id="serviceStatus" role="status">El proveedor de encuestas aún no está conectado. No hay encuestas activas ni recompensas que podamos acreditar.</p>
+      </div>
     </section>
 
     <section id="historyView" class="view hidden">
       <p class="eyebrow">TU ACTIVIDAD</p><h2>Historial</h2>
-      <div id="historyList" class="panel">Todavía no completaste encuestas.</div>
+      <div id="historyList" class="panel">El historial estará disponible cuando se conecte una cuenta y un backend seguro.</div>
     </section>
 
     <section id="withdrawView" class="view hidden">
-      <p class="eyebrow">CANJES</p><h2>Probá el menú de canje</h2>
+      <p class="eyebrow">RETIROS</p><h2>Retiros de dinero</h2>
       <div class="panel">
-        <p>Esta versión es una simulación. No envía dinero ni realiza transferencias.</p>
-        <label for="method">Método de ejemplo</label>
-        <select id="method"><option>Google Wallet (simulación)</option><option>Personal Pay (simulación)</option></select>
-        <button id="redeemButton" class="primary">Simular solicitud</button>
-        <p id="redeemMessage" class="notice" role="status">No ingreses correos, claves ni datos bancarios. No se necesitan para esta demo.</p>
+        <p>Los retiros están desactivados porque todavía no existe una integración de pagos ni fondos verificados.</p>
+        <p>No ingreses alias, CBU, CVU, contraseñas ni datos bancarios en esta versión.</p>
+        <button class="primary" type="button" disabled>Retiros no disponibles</button>
       </div>
     </section>
 
     <section id="aboutView" class="view hidden">
       <p class="eyebrow">INFORMACIÓN</p><h2>Sobre el proyecto</h2>
       <div class="panel">
-        <p><b>Argentina Rewards</b> es un prototipo educativo. Las encuestas, los puntos y los canjes son ficticios.</p>
-        <p>No hay pagos reales, premios garantizados ni conexión con Google Wallet o Personal Pay. No ingreses información personal o financiera.</p>
-        <p>Los datos de progreso se guardan solamente en este navegador mediante almacenamiento local.</p>
+        <p><b>Argentina Rewards</b> todavía está en preparación. Esta versión no contiene encuestas remuneradas, saldo real ni transferencias.</p>
+        <p>El sitio publicado en GitHub Pages es solo la interfaz. Para operar de verdad hacen falta un backend seguro, un proveedor de encuestas autorizado en Argentina y un procesador de pagos habilitado.</p>
+        <p>Nunca compartas claves privadas, contraseñas ni códigos de verificación.</p>
       </div>
     </section>
   </main>
-  <footer>Hecho como prototipo independiente 🇦🇷 · Sin pagos reales</footer>
+  <footer>Argentina Rewards 🇦🇷 · Servicio en preparación</footer>
   <script src="app.js"></script>
 </body>
 </html>
